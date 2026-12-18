@@ -10,11 +10,11 @@ plugins {
 }
 
 group = "com.stadiamaps"
-version = "3.0.0"
+version = "4.0.0"
 
 android {
     namespace 'com.stadiamaps.autocomplete'
-    compileSdk 36
+    compileSdk 37
 
     defaultConfig {
         minSdk 26

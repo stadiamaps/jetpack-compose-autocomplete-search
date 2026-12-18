@@ -9,7 +9,7 @@ plugins {
 
 android {
     namespace 'com.stadiamaps.autocomplete.demoapp'
-    compileSdk 36
+    compileSdk 37
 
     defaultConfig {
         applicationId "com.stadiamaps.autocomplete.demoapp"
